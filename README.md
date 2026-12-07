@@ -56,7 +56,7 @@ For reliable legal information, readers can refer to:
 
 ## 6. Further Reading
 
-For additional general educational articles on divorce, family law and related legal topics in India, readers may explore [Chamber of Mayank]([(https://www.chamberofmayank.com/noida/divorce-lawyer-in-noida)]).
+For additional general educational articles on divorce, family law and related legal topics in India, readers may explore [Chamber of Mayank](https://www.chamberofmayank.com/noida/divorce-lawyer-in-noida).
 
 ## Disclaimer
 
